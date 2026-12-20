@@ -13,7 +13,7 @@
 | [许可证](#许可证) | [**上手指南**](docs/上手.md) | |
 
 [![build](https://github.com/LUgABeEEE/DK-Line-following-car/actions/workflows/build.yml/badge.svg)](https://github.com/LUgABeEEE/DK-Line-following-car/actions/workflows/build.yml)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 > 🔧 **第一次上手？** 直接看 [**上手指南**](docs/上手.md) —— 装工具链、编译、烧录、连串口认版本、三步自检、跑一圈，30 分钟走完。
 
@@ -777,7 +777,7 @@ linefllowing_car.ioc   CubeMX 工程（改外设从这里进）
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 LUgABeEEE
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 LUgABeEEE
 
 第三方代码归属：`Drivers/STM32F1xx_HAL_Driver/` 与 `Drivers/CMSIS/` 为 STMicroelectronics /
 Arm 提供，`FreeRTOS/` 为 Amazon Web Services 提供，各自保留原有许可证（见对应目录内的
