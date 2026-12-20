@@ -14,6 +14,7 @@
 
 [![build](https://github.com/LUgABeEEE/DK-Line-following-car/actions/workflows/build.yml/badge.svg)](https://github.com/LUgABeEEE/DK-Line-following-car/actions/workflows/build.yml)
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 > 🔧 **第一次上手？** 直接看 [**上手指南**](docs/上手.md) —— 装工具链、编译、烧录、连串口认版本、三步自检、跑一圈，30 分钟走完。
 
